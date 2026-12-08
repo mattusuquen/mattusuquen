@@ -13,8 +13,6 @@ I am a Fullstack Software Engineer, currently working at Amazon Web Services sin
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matthew-usuquen)
-
 ## Contributions
 
 <img src="./contrib-heatmap.svg" width="860" alt="Matthew's GitHub contribution graph — auto-refreshed daily" />
